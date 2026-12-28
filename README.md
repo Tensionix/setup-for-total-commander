@@ -3,19 +3,20 @@
 <!-- audion:release -->
 <p align="center">
   <a href="https://audion.dev/downloads/setup-for-total-commander"><img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0b6db8?style=flat-square&logo=windows&logoColor=white"></a>
-  <a href="https://github.com/Tensionix/setup-for-total-commander/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tensionix/setup-for-total-commander?style=flat-square&label=release&color=e08a63"></a>
+  <a href="https://github.com/Tensionix/setup-for-total-commander/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tensionix/setup-for-total-commander?style=flat-square&label=release&color=2a7488"></a>
   <a href="https://github.com/Tensionix/setup-for-total-commander/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Tensionix/setup-for-total-commander/total?style=flat-square&label=downloads&color=5fd08a"></a>
-  <a href="https://github.com/Tensionix/setup-for-total-commander/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/setup-for-total-commander?style=flat-square&color=5fd08a&logo=apache&logoColor=white&cacheSeconds=3600"></a>
+  <a href="https://github.com/Tensionix/setup-for-total-commander/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/setup-for-total-commander?style=flat-square&color=5fd08a&cacheSeconds=3600"></a>
 </p>
 
-**Version 3.2.0** · 2026-09-18 · 26.3 MB
+**Version 3.2.1** · 2026-12-29 · 26.5 MB
 
-- [Direct download](https://dl.audion.dev/setup-for-total-commander/3.2.0/Audion_Setup_for_Total_Commander_v3.2.0_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/setup-for-total-commander/3.2.1/Audion_Setup_for_Total_Commander_v3.2.1_Full.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/setup-for-total-commander) — every version and how to install
+- [GitHub release](https://github.com/Tensionix/setup-for-total-commander/releases/tag/v3.2.1)
 
 <p align="center"><img src="docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: 0f48ebd62428516a3bb1857710ecda9b4c49e9b02c1451d6f7406c97542f5408`
+`SHA-256: 834f6fdd8557b185ac27186a46724931446ab67a95556a14b5ea8611c2f1fb5d`
 
 ---
 
