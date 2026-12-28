@@ -39,7 +39,7 @@ CONSOLIDATED LEGAL DOCUMENTS
 [L-a296f423c0d3] LICENSE-fzf.txt
 SHA256: a296f423c0d30ce3581435e78e7e36c5fe73984a882d8720c72e713b4593588b
 Components: fzf
-Captured from: S:\TOOLS\Audion Build Licenses\workspace\runs\20260918T030038Z_audion-setup-for-total-commander_007d96ff\collector_legal_files\fzf-bundled\LICENSE-fzf.txt
+Captured from: fzf-bundled/LICENSE-fzf.txt
 --------------------------------------------------------------------------------
 The MIT License (MIT)
 
@@ -68,7 +68,7 @@ THE SOFTWARE.
 [L-a73809e1ac6a] NOTICE-Audion-TC-Own-Binaries.md
 SHA256: a73809e1ac6a8712ede097eff90f0806480d792e0072c4b2a316e9664e48a80c
 Components: Audion TC own binaries
-Captured from: S:\TOOLS\Audion Build Licenses\workspace\runs\20260918T030038Z_audion-setup-for-total-commander_007d96ff\collector_legal_files\audion-tc-own-binaries-bundled\NOTICE-Audion-TC-Own-Binaries.md
+Captured from: audion-tc-own-binaries-bundled/NOTICE-Audion-TC-Own-Binaries.md
 --------------------------------------------------------------------------------
 # Собственные бинарники сборки Audion TC
 
@@ -119,7 +119,7 @@ Windows рисует для них сама; иных изображений Mic
 [L-c669f18dfcef] LICENSE-Office2007wlx-CPOL-1.02.txt
 SHA256: c669f18dfcefb134f8021f3369845f23981361a3dfd138c7af999640d8ad993d
 Components: Total Commander plugin: Office2007
-Captured from: S:\TOOLS\Audion Build Licenses\workspace\runs\20260918T030038Z_audion-setup-for-total-commander_007d96ff\collector_legal_files\total-commander-plugin-office2007-0.0.6.5\LICENSE-Office2007wlx-CPOL-1.02.txt
+Captured from: total-commander-plugin-office2007-0.0.6.5/LICENSE-Office2007wlx-CPOL-1.02.txt
 --------------------------------------------------------------------------------
 The Code Project Open License (CPOL) 1.02
 
